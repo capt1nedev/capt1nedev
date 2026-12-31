@@ -77,7 +77,7 @@ Right now I'm an Associate Software Developer at Thrive Dynamic Business Solutio
 <!-- activity:start -->
 <!-- Written by tools/activity.mjs every day. Edits inside this block get overwritten. -->
 
-<p align="center"><samp><b>954</b> contributions in the last year · <b>143</b> in the last 30 days · last active <b>Dec 25, 2026</b></samp></p>
+<p align="center"><samp><b>955</b> contributions in the last year · <b>142</b> in the last 30 days · last active <b>Dec 25, 2026</b></samp></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/capt1nedev/capt1nedev/output/snake-dark.svg" />
@@ -89,7 +89,7 @@ Right now I'm an Associate Software Developer at Thrive Dynamic Business Solutio
 
 | Status | Pull request | Opened |
 | :-- | :-- | :-- |
-| <img src="./assets/status/open.svg" height="20" alt="open" /> | [kucherenko/jscpd#1158](https://github.com/kucherenko/jscpd/pull/1158)<br /><sub>fix(action): propagate scanner exit status</sub> | Oct 7, 2026 |
+| <img src="./assets/status/merged.svg" height="20" alt="merged" /> | [kucherenko/jscpd#1158](https://github.com/kucherenko/jscpd/pull/1158)<br /><sub>fix(action): propagate scanner exit status</sub> | Oct 7, 2026 |
 | <img src="./assets/status/open.svg" height="20" alt="open" /> | [kucherenko/jscpd#1157](https://github.com/kucherenko/jscpd/pull/1157)<br /><sub>fix(html-reporter): declare finder runtime dependency</sub> | Oct 7, 2026 |
 | <img src="./assets/status/open.svg" height="20" alt="open" /> | [matthewwithanm/python-markdownify#284](https://github.com/matthewwithanm/python-markdownify/pull/284)<br /><sub>Bound table colspan parsing before integer conversion</sub> | Oct 7, 2026 |
 
